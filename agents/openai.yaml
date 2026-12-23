@@ -1,0 +1,13 @@
+interface:
+  display_name: COMSOL v2027 MCP・Java API ガイド
+  short_description: v2027 公式マニュアルを端末内で全文検索し、Java API と MCP 操作を支援します
+  default_prompt: $comsol-api-guide で COMSOL v2027 の公式 API を確認し、Java Shell 用のコードと検証手順を示してください。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
