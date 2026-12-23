@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.pdf
+*.sqlite*
+*.mph*
+.comsol-manual-v2027/
+.env*
+.venv/
